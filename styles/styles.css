@@ -1,0 +1,78 @@
+
+
+
+#titulo {
+    color: black;
+}
+
+.tituloh2 {
+    color: black;
+    
+}
+
+.contenedor-de-secciones {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.seccion-1 {
+    background-color: white;
+    padding: 10px;
+}
+
+.seccion-2 {
+    background-color: gray;
+    padding: 10px;
+    
+}
+
+h2 {
+    color: black;
+    padding: 10px;
+}
+
+h1 {
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
+
+div > img {background-color:  #ecbe3f;
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+}
+
+header {
+    background-color: #ecbe3f;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    text-align: center;
+}
+
+video {
+    width: 300px;
+    height: auto;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+main {
+    background-color: gray;
+}
+
+footer {
+    background-color: #ecbe3f;;
+    text-align: center;
+    padding: 10px;
+}
+
+body {
+    background-color: white;
+    padding: 40px;
+}
